@@ -10,5 +10,5 @@ This project analyses Kenyan Hospital Health Records using Microsoft Excel.
 - Electricty Disruption
 - New project so there was some difficulty in understanding
 - Difficulty juggling between work and the project 
-
+- Data Collection Challenge
 
